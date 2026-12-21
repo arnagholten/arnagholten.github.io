@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朋友交换麦子共享_麦友换种互助平台_社区共享麦种</title>
+<meta name="description" content="朋友交换麦子共享平台，汇集麦友换种、麦子交换记录、社区共享麦田与麦种互助故事，帮助你与朋友安全地交换麦子、共享收成与种植经验。">
+<meta name="keywords" content="朋友交换麦子共享,麦友换种,社区共享麦田,麦种互助,麦子交换">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "朋友交换麦子共享",
+  "url": "https://example.com/",
+  "description": "朋友交换麦子共享平台，助力麦友换种、社区共享麦田与麦种互助，记录真实交换与共享故事。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "朋友交换麦子共享",
+  "url": "https://example.com/",
+  "logo": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=320&q=70",
+  "foundingDate": "2019-06-08",
+  "areaServed": "中国",
+  "description": "以朋友为单位的小麦种子与收成交换社区，倡导透明记录、友好互助的麦子共享方式。"
+}
+</script>
+<style>
+:root{
+  --green-900:#1f4a37;
+  --green-700:#2f6b4f;
+  --green-500:#4d8f6b;
+  --green-200:#cfe4d6;
+  --green-50:#eef6f1;
+  --gold-600:#b47b18;
+  --gold-400:#d9a13b;
+  --gold-100:#fbf1dc;
+  --ink:#1d2b26;
+  --ink-soft:#4c5b55;
+  --line:#dfe7e1;
+  --bg:#f7faf8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,74,55,.09);
+  --shadow-lg:0 14px 40px rgba(31,74,55,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.2em}
+.container{width:min(1140px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶部信息条 */
+.topbar{background:var(--green-900);color:#e6f0ea;font-size:.82rem;padding:.5rem 0}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--green-900);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--green-500),var(--gold-400));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+nav.main-nav a:hover{background:var(--green-50);color:var(--green-700)}
+nav.main-nav a:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-weight:700;
+  padding:.62rem 1.15rem;border-radius:999px;font-size:.92rem;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
+.btn-primary{background:var(--green-700);color:#fff;box-shadow:0 6px 18px rgba(47,107,79,.28)}
+.btn-primary:hover{background:var(--green-900);transform:translateY(-1px)}
+.btn-ghost{background:var(--green-50);color:var(--green-700);border:1px solid var(--green-200)}
+.btn-ghost:hover{background:var(--green-200)}
+.btn-gold{background:var(--gold-600);color:#fff}
+.btn-gold:hover{background:#96640f}
+.menu-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.menu-toggle span{display:block;width:19px;height:2px;background:var(--green-900);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef6f1 0%,#f7faf8 45%,#fbf1dc 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--green-200);color:var(--green-700);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold-400)}
+h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--green-700);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(217,161,59,.32);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:52ch}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 1.1rem}
+.hero-facts{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.9rem;color:var(--ink-soft)}
+.hero-facts strong{display:block;font-size:1.35rem;color:var(--green-900);line-height:1.2}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-18px;background:#fff;border-radius:16px;
+  padding:.8rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;max-width:240px;
+  border:1px solid var(--line);
+}
+.hero-badge .dot{width:36px;height:36px;border-radius:10px;background:var(--gold-100);display:grid;place-items:center;font-size:1.1rem}
+.hero-badge b{display:block;font-size:.92rem}
+.hero-badge span{font-size:.78rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2.05rem)}
+.section-head p{color:var(--ink-soft)}
+.tag{
+  display:inline-block;background:var(--green-50);color:var(--green-700);
+  border:1px solid var(--green-200);border-radius:999px;padding:.2rem .7rem;
+  font-size:.78rem;font-weight:700;margin-bottom:.7rem;
+}
+
+/* 特性卡 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--green-200)}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{font-size:.94rem;color:var(--ink-soft);margin:0}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--green-50);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.8rem;
+}
+
+/* 交换流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem 1.2rem 1.2rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;right:.8rem;top:.4rem;font-size:2.3rem;font-weight:800;
+  color:var(--green-200);line-height:1;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem;position:relative}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;position:relative}
+
+/* 筛选与记录 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-700)}
+.chip[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;flex:1;min-width:210px}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;flex:1;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#9aa8a1}
+.record-empty{color:var(--ink-soft);font-size:.92rem;padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.record-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.record{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.record:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.record img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.record-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.record-meta{display:flex;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-soft);margin-bottom:.5rem}
+.pill{background:var(--gold-100);color:var(--gold-600);border-radius:999px;padding:.1rem .55rem;font-weight:700}
+.record h3{font-size:1.02rem;margin-bottom:.4rem}
+.record p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.record-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.84rem;
+  font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--green-500);color:var(--green-700)}
+.act[aria-pressed="true"]{background:var(--green-50);border-color:var(--green-500);color:var(--green-700)}
+.act:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
+
+/* 故事/干货 */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.article-list{display:grid;gap:1rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;
+  transition:box-shadow .22s,transform .22s;cursor:pointer;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.article-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article-item h3{font-size:1rem;margin-bottom:.3rem}
+.article-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.article-item .more{font-size:.82rem;color:var(--green-700);font-weight:700}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.side-panel h3{font-size:1.05rem}
+.side-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.side-panel li{font-size:.9rem;color:var(--ink-soft);display:flex;gap:.6rem;align-items:flex-start}
+.side-panel li b{color:var(--green-900)}
+.side-note{background:var(--green-50);border:1px dashed var(--green-200);border-radius:10px;padding:.8rem;font-size:.86rem;color:var(--green-900);margin-top:1rem}
+
+/* 数据/时间线 */
+.stats{background:var(--green-900);color:#e6f0ea;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem)}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.4rem;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.6rem,3.4vw,2.2rem);color:#fff;line-height:1.15}
+.stats-grid span{font-size:.88rem;opacity:.82}
+.stats h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);text-align:center;margin-bottom:1.6rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-50)}
+.faq-q:focus-visible{outline:2px solid var(--gold-400);outline-offset:-2px}
+.faq-q .icon{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--green-50);color:var(--green-700);display:grid;place-items:center;font-size:1rem;transition:.25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--green-700);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.91rem;color:var(--ink-soft);margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--green-700),var(--green-900));
+  border-radius:22px;color:#eaf3ed;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta p{opacity:.88;margin-bottom:1.1rem}
+.cta .form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1;min-width:180px;border:none;border-radius:999px;padding:.75rem 1.1rem;
+  font-family:inherit;font-size:.92rem;outline:none;background:rgba(255,255,255,.94);color:var(--ink);
+}
+.cta input:focus{box-shadow:0 0 0 3px rgba(217,161,59,.55)}
+.form-hint{font-size:.8rem;opacity:.75;margin-top:.7rem}
+
+/* 页脚 */
+footer{background:#16241e;color:#b9c9c0;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{max-width:38ch;color:#93a79d}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa399}
+
+/* 返回顶部 & Toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;
+  background:var(--green-700);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--green-900)}
+.to-top:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:var(--green-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;
+  background:rgba(22,36,30,.55);padding:1rem;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);max-height:88vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{font-size:1.15rem;margin-bottom:.5rem}
+.modal-card p{font-size:.92rem;color:var(--ink-soft)}
+.modal-card .close{
+  float:right;border:none;background:var(--green-50);color:var(--green-700);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.modal-card label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;outline:none;color:var(--ink);
+}
+.modal-card input:focus,.modal-card textarea:focus{border-color:var(--green-500);box-shadow:0 0 0 3px rgba(77,143,107,.18)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-badge{left:auto;right:10px;bottom:-16px}
+  .two-col{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:520px}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.main-nav a{display:block;padding:.65rem .8rem;border-radius:10px}
+  .nav-wrap{position:relative}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+  .hero-facts{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>麦友互助社区 · 以朋友为单位的麦种与收成共享</span>
+    <span>本周新增交换记录 37 条 · 覆盖 21 个麦区</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="朋友交换麦子共享首页">
+      <span class="logo-mark" aria-hidden="true">麦</span>
+      朋友交换麦子共享
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">共享价值</a></li>
+        <li><a href="#flow">换种流程</a></li>
+        <li><a href="#records">交换记录</a></li>
+        <li><a href="#stories">麦友故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入互助</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#records">找麦种</a>
+      <a class="btn btn-primary" href="#join">提交交换</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">麦友之间，值得信赖的换种方式</span>
+        <h1 id="hero-title">朋友交换麦子共享，让每一粒<em>麦种</em>都找到合适的麦田</h1>
+        <p class="hero-lead">朋友交换麦子共享，是一种以真实朋友关系为纽带的麦种与收成互助方式。把自己的留种、试种经验和当季收成分给可信的麦友，换回更适合本地气候的种子，也换回一份可以长期往来的信任。平台把每一次交换记下来，让麦子共享这件事有据可查、有来有回。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#records">浏览交换记录</a>
+          <a class="btn btn-ghost" href="#flow">了解换种流程</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>2,800+</strong>条麦友交换记录</div>
+          <div><strong>46 个</strong>常见麦种可查</div>
+          <div><strong>91%</strong>交换后愿意再次互助</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70"
+             alt="金黄的麦田里，麦友正在查看成熟麦穗并准备留种交换" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true">🌾</span>
+          <span><b>朋友间交换，先试用再推广</b><span>小批量换种，降低试错成本</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 共享价值 -->
+  <section id="why" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">共享价值</span>
+        <h2 id="why-title">为什么麦友更愿意用朋友交换的方式共享麦子</h2>
+        <p>大规模流通的麦种解决的是供应问题，朋友交换麦子共享解决的是适配问题。不同麦区的土壤、积温和播期差异很大，经过身边麦友亲口验证的种子，往往比参数表更可靠。把交换范围控制在朋友关系之内，也让留种、试种、反馈形成一个闭环。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌱</div>
+          <h3>种子来源看得清</h3>
+          <p>每一份交换的麦子都标注来源麦区、种植年份与上季表现，麦友之间彼此认识，来源信息更容易核实，也更容易追溯到留种人。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>以朋友关系为基础</h3>
+          <p>交换建立在长期往来之上，不追求一次性的成交量。一次换种失败了，双方会坐下来复盘原因，而不是简单地把责任推给种子。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧾</div>
+          <h3>过程留下记录</h3>
+          <p>换出多少、换入多少、播期与出苗情况，都可以在平台形成简单记录。记录积累起来，就是一份属于麦友社群自己的本地化数据。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💡</div>
+          <h3>经验一起共享</h3>
+          <p>换种往往附带经验交换。怎样处理种子表面、怎样安排播量、什么时候补墒，这些细节在朋友交换麦子共享的场景里流传得最充分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 换种流程 -->
+  <section id="flow" aria-labelledby="flow-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">换种流程</span>
+        <h2 id="flow-title">朋友交换麦子共享的四步流程</h2>
+        <p>麦子共享不需要复杂的条款。把该说清的事说清，把该记录的记下，交换就可以进行。下面四个步骤是麦友们在长期互助中形成的一般做法。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>登记留种</h3>
+          <p>先说明自己手上有什么。麦种名称、留种时间、上季表现、可换出的数量，越具体，越容易找到愿意交换的麦友。</p>
+        </div>
+        <div class="step">
+          <h3>匹配需求</h3>
+          <p>看看对方希望换到什么样的麦子。是更抗倒伏，还是更耐晚播，或是想试一个本地从未种过的品种，目标清楚匹配就快。</p>
+        </div>
+        <div class="step">
+          <h3>小批量互换</h3>
+          <p>首次交换建议控制在小批量，先试后扩。双方各自留出观察地块，记录出苗、越冬、抽穗与成熟表现，避免一次性铺开带来的风险。</p>
+        </div>
+        <div class="step">
+          <h3>反馈回填</h3>
+          <p>季节结束后把结果回填到交换记录里，包括产量变化、病害情况和是否需要继续留种。反馈越真实，下一轮朋友交换麦子共享越有参考价值。</p>
+        </div>
+      </div>
+      <div class="two-col" style="margin-top:2.2rem">
+        <div>
+          <h3>交换前的三项确认</h3>
+          <p>麦友们在开启一轮换种前，通常会确认三件事：一是种子是否来自正规留种流程，有无霉变与虫蛀；二是双方对播种时间的预期是否一致，晚播与早播对同一个品种的表现影响很大；三是双方能否提供完整的生长反馈，缺少反馈的交换很难沉淀为可信记录。</p>
+          <p>这三项确认看起来琐碎，但正是它们让朋友交换麦子共享能够长期运转。麦子共享不只是物品的流动，更是信息与责任的往来。</p>
+        </div>
+        <aside class="side-panel">
+          <h3>交换小贴士</h3>
+          <ul>
+            <li><b>标注来源：</b>写清上季是否在同村试种成功，减少误判。</li>
+            <li><b>分装防潮：</b>使用透气布袋或纸袋，避免密闭塑料袋子在运输途中结露。</li>
+            <li><b>附一页说明：</b>把播期、播量与注意事项手写或打印出来，比口头交代更可靠。</li>
+          </ul>
+          <div class="side-note">平台建议：首次与陌生麦友交换时，先以少量麦子共享试种，确认适应性良好后再扩大交换规模。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 交换记录（可筛选/搜索） -->
+  <section id="records" aria-labelledby="records-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">交换记录</span>
+        <h2 id="records-title">正在进行的麦友换种与共享</h2>
+        <p>下面是麦友们近期公开发布的交换记录。可以选择区域或麦种类型筛选，也可以直接搜索关键词，查看是否有人愿意与你交换麦子、共享留种。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search-box">
+          <span class="sr-only">搜索交换记录</span>
+          <input type="search" id="recordSearch" placeholder="搜索麦种、麦区或交换描述，如：春小麦、耐旱">
+        </label>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="冬麦" aria-pressed="false">冬麦</button>
+        <button class="chip" data-filter="春麦" aria-pressed="false">春麦</button>
+        <button class="chip" data-filter="留种" aria-pressed="false">留种</button>
+        <button class="chip" data-filter="试种" aria-pressed="false">试种</button>
+      </div>
+
+      <p class="record-empty" id="recordEmpty">没有找到匹配的交换记录，换一个关键词试试，或先登记自己的留种信息。</p>
+
+      <div class="record-grid" id="recordGrid">
+        <article class="record" data-tags="冬麦 留种" data-text="黄淮麦区 冬性小麦 留种 抗倒伏 朋友之间交换">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="冬麦田里整齐的麦垄与正在留种的麦穗" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">冬麦</span><span>黄淮麦区 · 男 麦友</span></div>
+            <h3>换出本地越冬表现稳定的冬性留种</h3>
+            <p>自家连种三年的冬麦留种，越冬率稳定，分蘖中等。愿以二十斤为单位交换，换入更耐旱的冬麦品种，双方可互换试种结果。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">128</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-tags="春麦 试种" data-text="西北麦区 春小麦 早熟 试种 麦友换种">
+          <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=70" alt="西北麦区的春小麦在短生育期内抽穗" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">春麦</span><span>西北麦区 · 女 麦友</span></div>
+            <h3>寻找早熟春麦，交换丰产型后茬麦子</h3>
+            <p>当地热量有限，希望换到生育期偏短的春麦种子。手上有去年试种表现不错的高产品种，可小批量互换，方便双方同季对比。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">96</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-tags="留种 冬麦" data-text="华北 麦种 留种 黑麦 麦友 朋友交换">
+          <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=700&q=70" alt="麦场上的麦粒与用于留种的完整麦穗" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">留种</span><span>华北平原 · 麦友</span></div>
+            <h3>黑麦与普通小麦的互换试种</h3>
+            <p>想找一位愿意把黑麦当试种的麦友。黑麦抗逆性好，我提供的是本地表现稳定的普通小麦留种，愿按一对一比例交换，先各试半亩。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">74</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-tags="试种 冬麦" data-text="长江中下游 抗湿 冬麦 试种 换种记录">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="雨后麦田里麦苗与湿润土壤的近景" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">试种</span><span>长江中下游 · 麦友</span></div>
+            <h3>寻找耐湿冬麦，愿共享全程观察笔记</h3>
+            <p>本区春季返青后雨水偏多，迫切需要耐湿性好一些的冬麦。愿意把自己多年记录的施肥、防病与产量笔记一并共享，作为交换条件。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">112</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-tags="春麦 留种" data-text="东北 春麦 密植 留种 晚播 麦友共享">
+          <img src="https://images.unsplash.com/photo-1554844453-7ea2a562a6cd?auto=format&fit=crop&w=700&q=70" alt="东北麦区清晨麦田里带露水的麦穗" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">春麦</span><span>东北麦区 · 麦友</span></div>
+            <h3>晚播条件下表现尚可的春麦留种</h3>
+            <p>去年因轮作原因被迫推迟播种，这个品种仍然顺利抽穗。想换给同样遇到晚播难题的朋友，也欢迎有更好方案的人来交流。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">63</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-tags="试种 留种" data-text="山地 麦区 抗倒伏 试种 交换 麦友">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="山地麦友在麦田边交流换种与留种经验" loading="lazy" width="700" height="440">
+          <div class="record-body">
+            <div class="record-meta"><span class="pill">试种</span><span>山地麦区 · 麦友</span></div>
+            <h3>抗倒伏试种互换，代收后统一反馈</h3>
+            <p>坡地风大，倒伏问题突出。愿意和三位麦友组成小范围试种小组，各自拿到不同来源的抗倒伏麦种，收获后统一整理反馈。</p>
+            <div class="record-actions">
+              <button class="act like-btn" aria-pressed="false">👍 想交换 <span class="count">87</span></button>
+              <button class="act save-btn" aria-pressed="false">⭐ 收藏</button>
+              <button class="act share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 故事与资讯 -->
+  <section id="stories" aria-labelledby="stories-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">麦友故事</span>
+        <h2 id="stories-title">朋友交换麦子共享里的那些人、那些田</h2>
+        <p>麦子共享之所以有生命力，是因为它总发生在具体的人和具体的田之间。下面几篇记录，来自麦友们的真实互助经验，也记录着他们在换种过程中的取舍与判断。</p>
+      </div>
+      <div class="two-col">
+        <div class="article-list" id="articleList">
+          <article class="article-item" tabindex="0" role="button" data-author="老陈，华北平原麦友，连年留种八年" data-detail="老陈的换种经验：先把种子分区存放，标注年份与来源，避免不同批次混放。每次交换前先看对方上一季的反馈记录，确认适应性之后，再决定交换数量。">
+            <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=400&q=70" alt="老陈在麦场上分装准备交换的麦种" loading="lazy" width="400" height="300">
+            <div>
+              <h3>八年留种，他把每批麦子都写成了一张小卡片</h3>
+              <p>从最初随手装袋，到后来给每份麦种留一张记录卡，老陈说，朋友交换麦子共享最怕的就是信息断了。卡片上写着播期、播量、越冬情况，换出去的时候连卡片一起给。</p>
+              <span class="more">查看麦友经验 →</span>
+            </div>
+          </article>
+          <article class="article-item" tabindex="0" role="button" data-author="小周，西北麦区麦友，专注早熟型麦子" data-detail="小周的判断方法：先看积温数据，再对照本地近三年播期。她习惯把试种控制在半亩以内，等抽穗稳定之后，再向周边麦友推荐。">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=400&q=70" alt="小周在麦田里记录早熟麦种的抽穗时间" loading="lazy" width="400" height="300">
+            <div>
+              <h3>为了赶上一个播期，她用三年换来了合适的麦种</h3>
+              <p>热量有限的地方，晚一天播种就可能影响整季。小周先后和四位麦友交换，最终找到了抽穗更早的麦种，也把三年的对比记录公开共享，供后来者参考。</p>
+              <span class="more">查看麦友经验 →</span>
+            </div>
+          </article>
+          <article class="article-item" tabindex="0" role="button" data-author="阿禾，长江中下游麦友，关注耐湿与防病" data-detail="阿禾的做法：雨季前先留出观察田，和麦友约定统一的记录格式，每两周互传一次田间照片，用共同的标准比对表现。">
+            <img src="https://images.unsplash.com/photo-1501786503618-5bcfb4d5a73e?auto=format&fit=crop&w=400&q=70" alt="阿禾在雨后的麦田里查看麦苗长势" loading="lazy" width="400" height="300">
+            <div>
+              <h3>雨季难过，她把换种做成了一场长期的田间对比</h3>
+              <p>耐湿性是本地麦友最关心的问题。阿禾和几位朋友约好统一记录方式，每周互传田间照片，一年下来，谁的麦种更稳、谁的判断更准，一目了然。</p>
+              <span class="more">查看麦友经验 →</span>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side-panel" aria-label="麦友共享须知">
+          <h3>共享须知</h3>
+          <ul>
+            <li><b>量力而行：</b>交换数量以不影响自家生产为限，留足自用后再谈共享。</li>
+            <li><b>先试后推：</b>新麦种先在少量地块试种，确认适应再扩大交换范围。</li>
+            <li><b>如实反馈：</b>无论表现好坏，都请把结果写回记录，这比单次成功更有价值。</li>
+            <li><b>尊重留种人：</b>未经留种人同意，不将对方提供的麦种用于商业推广。</li>
+          </ul>
+          <div class="side-note">提示：点击左侧任一故事卡片，可以查看对应麦友的详细经验说明。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="stats-title">
+    <div class="container">
+      <div class="stats">
+        <h2 id="stats-title">麦友社群的共享规模</h2>
+        <div class="stats-grid">
+          <div><b>2,800+</b><span>累计交换记录</span></div>
+          <div><b>1,140</b><span>参与互助的麦友</span></div>
+          <div><b>46</b><span>可查麦种类型</span></div>
+          <div><b>21</b><span>覆盖主要麦区</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于朋友交换麦子共享的常见疑问</h2>
+        <p>下面整理了麦友们最常问到的几个问题。如果还有疑问，可以在加入互助的表单里直接留言。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">朋友交换麦子共享和普通买种有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>区别主要在信息来源和后续反馈。购买种子得到的是标准化的商品参数，而朋友交换麦子共享得到的是经过本地实际种植验证的经验。交换之后，双方还会继续交流出苗、越冬和产量表现，这种持续反馈是普通买卖难以提供的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次参与换种，交换多少合适？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议首次交换控制在小批量，够试种一小块地即可。先观察一整季的表现，确认适应本地条件后再扩大。平台上的交换记录也会显示麦友的反馈情况，可以作为判断依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交换的麦子需要做哪些基础处理？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般会先清理杂质、剔除瘪粒与病粒，选择干燥通风处短期存放，避免受潮结露。运输时用透气袋或纸袋分装，并随袋附上产地、年份与播种注意事项，方便对方接手后直接使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">试种失败了怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先复盘原因。可以对照播期、播量、土壤墒情和当地病害情况逐项排查，必要时与留种人一起分析。失败本身也是记录的一部分，把结果如实写回交换记录，对其他麦友同样有价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">共享过程中如何保护自己的留种成果？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台建议在交换时明确说明使用范围：仅限试种、可继续留种，还是可向其他麦友转分享。把边界说在前面，既保护留种人的心血，也让朋友交换麦子共享的关系更长久。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入互助 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">把你手上的麦子，变成一份可共享的信任</h2>
+          <p>留下你的邮箱或联系方式，我们会把近期适合交换的麦种清单和麦友反馈发送给你。你也可以直接在下面的入口登记自己的留种信息，开启第一轮朋友交换麦子共享。</p>
+          <div class="form-row">
+            <label class="sr-only" for="joinEmail">邮箱或联系方式</label>
+            <input id="joinEmail" type="email" placeholder="你的邮箱，例如 maiyou@example.com" autocomplete="email">
+            <button class="btn btn-gold" id="joinBtn" type="button">获取共享清单</button>
+          </div>
+          <p class="form-hint" id="joinHint">信息仅用于发送麦种清单与交换提醒，可随时退出。</p>
+        </div>
+        <div>
+          <button class="btn btn-ghost" id="openSubmit" type="button" style="width:100%;padding:.9rem 1.2rem">我要登记一份麦子共享</button>
+          <p style="font-size:.85rem;opacity:.78;margin-top:.9rem">登记内容包括麦种名称、来源麦区、可换出数量与期望换入的品种类型，提交后会在交换记录中展示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:.8rem">
+          <span class="logo-mark" aria-hidden="true">麦</span>
+          朋友交换麦子共享
+        </a>
+        <p>以朋友为单位的小麦种子与收成交换社区，倡导透明记录、友好互助的麦子共享方式，让每一粒留种都被认真对待。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#why">共享价值</a></li>
+          <li><a href="#flow">换种流程</a></li>
+          <li><a href="#records">交换记录</a></li>
+          <li><a href="#stories">麦友故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见话题</h3>
+        <ul>
+          <li><a href="#faq">冬麦留种怎么选</a></li>
+          <li><a href="#faq">春麦晚播如何应对</a></li>
+          <li><a href="#faq">换种前的三项确认</a></li>
+          <li><a href="#faq">试种失败如何复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：maiyou@example.com</li>
+          <li>工作时间：周一至周六 9:00–18:00</li>
+          <li>面向全国麦友开放互助</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 朋友交换麦子共享 · 麦友互助社区</span>
+      <span>交换有记录 · 共享有回音 · 留言请通过邮箱联系</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者/故事详情弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-card">
+    <button class="close" data-close-modal aria-label="关闭">✕</button>
+    <h3 id="authorModalTitle">麦友经验</h3>
+    <p id="authorName" style="font-weight:700;color:var(--green-700)"></p>
+    <p id="authorDetail"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close-modal>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 登记提交弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-card">
+    <button class="close" data-close-modal aria-label="关闭">✕</button>
+    <h3 id="submitModalTitle">登记一份麦子共享</h3>
+    <p>填写你手上可换出的麦种信息，提交后会生成一条新的交换记录草稿。</p>
+    <label for="subName">麦种名称</label>
+    <input id="subName" type="text" placeholder="例如：耐旱冬麦留种">
+    <label for="subArea">来源麦区</label>
+    <input id="subArea" type="text" placeholder="例如：黄淮麦区">
+    <label for="subNote">交换说明</label>
+    <textarea id="subNote" rows="3" placeholder="可换出数量、期望换入的品种类型、能否提供试种反馈"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close-modal>取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交登记</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', '展开导航菜单');
+    });
+  });
+
+  /* 交换记录筛选与搜索 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var records = Array.prototype.slice.call(document.querySelectorAll('#recordGrid .record'));
+  var searchInput = document.getElementById('recordSearch');
+  var emptyEl = document.getElementById('recordEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    records.forEach(function(r){
+      var tags = r.getAttribute('data-tags') || '';
+      var text = (r.getAttribute('data-text') || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      r.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = String(Math.max(n - 1, 0));
+        showToast('已取消，想交换的人会少看到一次你');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = String(n + 1);
+        showToast('已标记想交换，记录会出现在你的关注列表');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '⭐ 收藏' : '★ 已收藏';
+      if(btn.textContent.indexOf('已收藏') > -1){
+        showToast('已收藏这条麦友交换记录');
+      }else{
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); resolve();
+    });
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(window.location.href).then(function(){
+        showToast('交换记录链接已复制，可以发给麦友了');
+      });
+    });
+  });
+
+  /* 故事卡片 -> 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  var nameEl = document.getElementById('authorName');
+  var detailEl = document.getElementById('authorDetail');
+  document.querySelectorAll('#articleList .article-item').forEach(function(card){
+    function openAuthor(){
+      nameEl.textContent = '麦友：' + (card.getAttribute('data-author') || '');
+      detailEl.textContent = card.getAttribute('data-detail') || '';
+      modal.classList.add('open');
+    }
+    card.addEventListener('click', openAuthor);
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openAuthor(); }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      a.style.maxHeight = isOpen ? '0px' : (a.scrollHeight + 'px');
+    });
+  });
+
+  /* 提交登记弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('open');
+  });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var nm = document.getElementById('subName').value.trim();
+    var ar = document.getElementById('subArea').value.trim();
+    if(!nm || !ar){
+      showToast('请填写麦种名称与来源麦区');
+      return;
+    }
+    submitModal.classList.remove('open');
+    showToast('登记已提交，稍后会在交换记录中更新');
+    document.getElementById('subName').value = '';
+    document.getElementById('subArea').value = '';
+    document.getElementById('subNote').value = '';
+  });
+
+  /* 弹窗关闭 */
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('open');
+    });
+    m.querySelectorAll('[data-close-modal]').forEach(function(btn){
+      btn.addEventListener('click', function(){ m.classList.remove('open'); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  /* 加入表单 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinEmail = document.getElementById('joinEmail');
+  var joinHint = document.getElementById('joinHint');
+  joinBtn.addEventListener('click', function(){
+    var v = joinEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      joinHint.textContent = '请填写有效的邮箱地址，方便接收麦种清单。';
+      joinHint.style.color = '#f3c96b';
+      return;
+    }
+    joinHint.textContent = '已记录，共享清单会发送到 ' + v + '，请留意查收。';
+    joinHint.style.color = '#cfe4d6';
+    joinEmail.value = '';
+    showToast('已提交，共享清单正在整理中');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
